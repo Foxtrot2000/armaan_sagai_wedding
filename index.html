@@ -484,7 +484,7 @@ const A=META.anim;
    [500,680,'','font-family:var(--script);font-size:6.2cqw;color:#7a1d24','Wedding Celebrations'],
    [572,778,'orn','','<i></i>✦<i></i>'],
    [648,876,'','font-size:4.4cqw','of our son'],
-   [932,1256,'','font-family:var(--script);font-size:10cqw;color:#c9a24a','&amp;'],
+   [932,1256,'','font-family:var(--script);font-size:7.5cqw;color:#c9a24a','with'],
    [1145,1519,'','font-size:4.2cqw','D/o Smt. Saroj &amp; Sh. Rajesh Jain'],
    [1380,1762,'orn','','<i></i>✦<i></i>'],
    [1444,1828,'','font-size:4.8cqw;font-weight:600;letter-spacing:.16em;padding-left:.16em;color:#7a1d24','15<sup>TH</sup> &amp; 18<sup>TH</sup>'],
@@ -744,7 +744,7 @@ setInterval(()=>{ if(!current||document.hidden||reduce||!started||inTransition) 
 },4800);
 
 /* =================== ENVELOPE → FIRST SCENE =================== */
-const song=$('#song'); song.volume=.55;
+const song=$('#song'); song.volume=.44;
 /* the song starts from its 10-second mark, and loops back to it (skips the intro) */
 const SONG_START=10;
 song.addEventListener('ended',()=>{ try{ song.currentTime=SONG_START; }catch(e){} song.play().catch(()=>{}); });
@@ -786,7 +786,7 @@ document.addEventListener('visibilitychange',()=>{ if(document.hidden) song.paus
 
 /* =================== AUTO-PLAY: each card holds, then the next one rises in =================== */
 const AUTO=(()=>{
-  const DUR={us:3.5,date:6,family:8,sagai:6,wedding:8,venues:0};   // seconds per card (0 = last card, stop)
+  const DUR={us:3.5,date:6,family:10,sagai:8,wedding:10,venues:0};   // seconds per card (0 = last card, stop)
   const prog=$('#prog'), pill=$('#ppill'), rp=$('#replay');
   prog.innerHTML=SECTIONS.map(()=>'<i><b></b></i>').join('');
   const bars=[...prog.querySelectorAll('b')];
